@@ -1,0 +1,15 @@
+C:\PJATK\WARP\WARP-LAB04\lab04\bin\Release\net10.0\lab04.exe
+C:\PJATK\WARP\WARP-LAB04\lab04\bin\Release\net10.0\lab04.deps.json
+C:\PJATK\WARP\WARP-LAB04\lab04\bin\Release\net10.0\lab04.runtimeconfig.json
+C:\PJATK\WARP\WARP-LAB04\lab04\bin\Release\net10.0\lab04.dll
+C:\PJATK\WARP\WARP-LAB04\lab04\bin\Release\net10.0\lab04.pdb
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\lab04.GeneratedMSBuildEditorConfig.editorconfig
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\lab04.AssemblyInfoInputs.cache
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\lab04.AssemblyInfo.cs
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\lab04.csproj.CoreCompileInputs.cache
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\lab04.sourcelink.json
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\lab04.dll
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\refint\lab04.dll
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\lab04.pdb
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\lab04.genruntimeconfig.cache
+C:\PJATK\WARP\WARP-LAB04\lab04\obj\Release\net10.0\ref\lab04.dll
