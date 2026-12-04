@@ -10,7 +10,8 @@ on:
       - main
 
 env:
-  PROJECT_PATH: ./src/ProjectThatDoesNotExist/Project.csproj
+  DOTNET_VERSION: 10.0.x
+  PROJECT_PATH: ./lab04/lab04.csproj
 
 
 jobs:
